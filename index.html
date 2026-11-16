@@ -13,7 +13,8 @@
     />
     <meta name="author" content="Helen Tamene" />
     <title>Helen Tamene |Portfolio</title>
-    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header>
@@ -107,13 +108,24 @@
           I believe that every small step in learning brings me closer to my
           goals.
         </p>
+
         <h3>A Talk I Recommend</h3>
 
         <iframe
-          src="https://www.youtube.com/embed/6nldGpSCQ6PWVlvz"
           width="560"
           height="315"
-          title="YouTube video"
+          src="https://www.youtube.com/embed/hA18pES2iaM"
+          title="A Talk I Recommend"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
           allowfullscreen
         >
         </iframe>
@@ -382,6 +394,19 @@ int main() {
           width="600"
           height="200"
         />
+        <h3>Where I study</h3>
+
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.940001218184!2d38.80717847352659!3d8.885170691226875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793907403658!5m2!1sen!2set"
+          width="600"
+          height="450"
+          title="Map of Addis Ababa Science and Technology University"
+          style="border: 0"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+        >
+        </iframe>
         <h3>Send me a message</h3>
 
         <form action="thank-you.html" method="get">
@@ -533,39 +558,24 @@ int main() {
             alt="Email"
           />
         </map>
-        <h3>Where I study</h3>
-
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3941.940001218184!2d38.80717847352659!3d8.885170691226875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793907403658!5m2!1sen!2set"
-          width="600"
-          height="450"
-          title="Map of Addis Ababa Science and Technology University"
-          style="border: 0"
-          allowfullscreen
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-        >
-        </iframe>
       </section>
     </main>
     <footer>
       <p>&copy; 2026 Helen Tamene. All rights reserved.</p>
+      <p>Last updated: 16 November 2026</p>
     </footer>
     <script>
       const canvas = document.getElementById("logo");
       const ctx = canvas.getContext("2d");
 
-      // Blue square background
       ctx.fillStyle = "#1f5fa8";
       ctx.fillRect(0, 0, 120, 120);
 
-      // White circle
       ctx.beginPath();
       ctx.arc(60, 60, 45, 0, 2 * Math.PI);
       ctx.fillStyle = "white";
       ctx.fill();
 
-      // My initials
       ctx.fillStyle = "#1f5fa8";
       ctx.font = "bold 36px Arial";
       ctx.textAlign = "center";

@@ -13,17 +13,23 @@
     />
     <meta name="author" content="Helen Tamene" />
     <title>Projects | Helen Tamene</title>
-    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="icon" type="image/png" href="images/favicon.png?v=2" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
       <nav>
-        <a href="index.html">Back to Home</a>
+        <a href="index.html">← Back to Home</a>
       </nav>
+      <h1>My Projects</h1>
+      <p>Details of projects I have worked on.</p>
     </header>
+
     <main>
-      <article>
-        <h2>My Projects</h2>
+      <section>
+        <h2>Project Summary</h2>
+
         <table border="1" cellpadding="8" cellspacing="0">
           <caption>
             Project Summary
@@ -41,23 +47,23 @@
           <tbody>
             <tr>
               <td>Learning Management System</td>
-              <td>C++,MySQL</td>
+              <td>C++, MySQL</td>
               <td>2026</td>
-              <td><a href="#lms">View Project</a></td>
+              <td><a href="#lms">Details</a></td>
             </tr>
 
             <tr>
               <td>Hotel Management System</td>
-              <td>C++,MySQL</td>
+              <td>C++, MySQL</td>
               <td>2026</td>
-              <td><a href="#hotel">View Project</a></td>
+              <td><a href="#hotel">Details</a></td>
             </tr>
 
             <tr>
               <td>Apple Website Clone</td>
-              <td>HTML,CSS,JavaScript</td>
+              <td>HTML, CSS, JavaScript</td>
               <td>2026</td>
-              <td><a href="#apple">View Project</a></td>
+              <td><a href="#apple">Details</a></td>
             </tr>
           </tbody>
 
@@ -68,7 +74,105 @@
             </tr>
           </tfoot>
         </table>
-        <h3>Watch the demo</h3>
+      </section>
+
+      <section id="project-list">
+        <h2>My Projects</h2>
+
+        <article id="lms">
+          <h3>Learning Management System</h3>
+          <img
+            src="images/project-lms.png"
+            alt="Screenshot of my Learning Management System"
+            width="400"
+            height="250"
+          />
+          <p>
+            A system designed to support learning activities and manage
+            educational information.
+          </p>
+
+          <details>
+            <summary>How I Built It</summary>
+            <ol>
+              <li>Identified the main system requirements.</li>
+              <li>Designed the system structure and database.</li>
+              <li>Developed the main system features.</li>
+              <li>Tested the system and corrected errors.</li>
+            </ol>
+          </details>
+
+          <h4>Technologies Used</h4>
+          <ul>
+            <li>C++</li>
+            <li>MySQL</li>
+          </ul>
+        </article>
+
+        <article id="hotel">
+          <h3>Hotel Management System</h3>
+          <img
+            src="images/project-hotel.png"
+            alt="Screenshot of my Hotel Management System"
+            width="400"
+            height="250"
+          />
+          <p>
+            A system designed to simplify hotel operations and manage
+            hotel-related information.
+          </p>
+
+          <details>
+            <summary>How I Built It</summary>
+            <ol>
+              <li>Identified hotel management requirements.</li>
+              <li>Designed the database and system structure.</li>
+              <li>Developed the required features.</li>
+              <li>Tested the system and corrected errors.</li>
+            </ol>
+          </details>
+
+          <h4>Technologies Used</h4>
+          <ul>
+            <li>C++</li>
+            <li>MySQL</li>
+          </ul>
+        </article>
+
+        <article id="apple">
+          <h3>Apple Website Clone</h3>
+          <img
+            src="images/project-apple.png"
+            alt="Screenshot of my Apple website clone"
+            width="400"
+            height="250"
+          />
+          <p>
+            A website inspired by Apple's website, created to practice front-end
+            web development.
+          </p>
+
+          <details>
+            <summary>How I Built It</summary>
+            <ol>
+              <li>Studied the design and layout of Apple's website.</li>
+              <li>Created the HTML structure.</li>
+              <li>Added CSS styling and website elements.</li>
+              <li>Tested the website in a browser.</li>
+            </ol>
+          </details>
+
+          <h4>Technologies Used</h4>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="demo">
+        <h2>Project Demo</h2>
 
         <video
           controls
@@ -89,83 +193,25 @@
 
           Your browser does not support the video tag.
         </video>
-      </article>
+      </section>
 
-      <h3 id="lms">Learning Management System</h3>
-      <p>
-        A system designed to support learning activities and manage educational
-        information.
-      </p>
-<details>
-      <summary>How I Built It</summary>
-      <ol>
-        <li>Identified the main system requirements.</li>
-        <li>Designed the system structure.</li>
-        <li>Developed the main features.</li>
-        <li>Tested the system and fixed errors.</li>
-      </ol>
-</details>
-      <h4>Technologies Used</h4>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>MySQL</li>
-      </ul>
+      <section>
+        <h2>Useful Resources</h2>
 
-      <h3 id="hotel">Hotel Management System</h3>
-      <p>A system designed to help manage hotel operations.</p>
-details>
-      <summary>How I Built It</summary>
-      <ol>
-        <li>Identified hotel management requirements.</li>
-        <li>Designed the database and system structure.</li>
-        <li>Developed the required features.</li>
-        <li>Tested the system.</li>
-      </ol>
-</details>
-      <h4>Technologies Used</h4>
-      <ul>
-        <li>C++</li>
-        <li>MySQL</li>
-      </ul>
+        <p>
+          Useful reference:
+          <a href="https://www.w3.org/">W3C — HTML standards</a>
+        </p>
 
-      <h3 id="apple">Apple Website Clone</h3>
-
-      <p>
-        A website inspired by Apple's website, built to practice web
-        development.
-      </p>
-details>
-      <summary>How I Built It</summary>
-      <ol>
-        <li>Studied the design of Apple's website.</li>
-        <li>Created the HTML structure.</li>
-        <li>Added styling and website elements.</li>
-        <li>Tested the website in a browser.</li>
-      </ol>
-</details>
-      <h4>Technologies Used</h4>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-      </ul>
-      <hr />
-
-      <h2>Useful Resources</h2>
-
-      <p>
-        Learn HTML:
-        <a href="https://www.w3.org/"> Visit W3C Website </a>
-      </p>
-
-      <p>
-        <a href="index.html#contact"> Contact Me </a>
-      </p>
+        <p>
+          <a href="index.html#contact">Contact me</a>
+        </p>
+      </section>
     </main>
+
     <footer>
-      <p>Copyright 2026 Helen Tamene. All rights reserved.</p>
+      <p>&copy; 2026 Helen Tamene. All rights reserved.</p>
+      <p>Last updated: 16 November 2026</p>
     </footer>
   </body>
 </html>
